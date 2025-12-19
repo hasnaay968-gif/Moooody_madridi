@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hala Madrid | ريمونتادا قلبي 👑</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+        body, html { margin: 0; padding: 0; height: 100%; background-color: #f4f7fc; font-family: 'Cairo', sans-serif; overflow: hidden; }
+        .container { height: 100%; width: 100%; background: linear-gradient(135deg, #001e4e 0%, #003380 100%); display: flex; align-items: center; justify-content: center; }
+        .slide { display: none; height: 100%; width: 100%; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; }
+        .active { display: flex; animation: slideIn 0.8s ease-out; }
+        .card { background: white; width: 90%; max-width: 450px; padding: 40px 30px; border-radius: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); border-top: 8px solid #FEBE10; }
+        h1 { color: #001e4e; font-size: 24px; margin-bottom: 20px; font-weight: 700; }
+        p { color: #222; font-size: 18px; line-height: 1.8; margin: 12px 0; font-weight: 500; }
+        button { background: #001e4e; color: white; border: none; padding: 14px 40px; border-radius: 50px; cursor: pointer; font-weight: bold; font-size: 17px; transition: 0.3s; margin-top: 15px; }
+        button:hover { background: #FEBE10; color: #001e4e; transform: scale(1.05); }
+        input { width: 85%; padding: 14px; margin: 20px 0; border: 2px solid #001e4e; border-radius: 20px; text-align: center; font-family: 'Cairo'; font-size: 16px; }
+        .heart-icon { font-size: 45px; color: #ff4d4d; margin-bottom: 10px; animation: beat 1.2s infinite; }
+        @keyframes beat { 0% {transform: scale(1);} 50% {transform: scale(1.1);} 100% {transform: scale(1);} }
+        @keyframes slideIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="slide active" id="slide-0">
+        <div class="card">
+            <h1>Hala Madrid 👑</h1>
+            <p>أهلاً بمَلِك قلبي والبيت الأبيض..</p>
+            <p>اكتب التاريخ المفضل عشان تفتح أبواب مملكتك.</p>
+            <input type="password" id="password" placeholder="-- / --">
+            <button onclick="checkPassword()">دخول الملوك 🗝️</button>
+        </div>
+    </div>
+
+    <div class="slide" id="slide-1"><div class="card"><div class="heart-icon">🤍</div><h1>اعتراف ملكي..</h1><p>بيقولوا إن مدريد أعظم نادي في التاريخ.. وأنا بقول إن معرفتي بيك هي أعظم صدفة في تاريخ حياتي كلها.</p><button onclick="nextSlide(2)">كمل.. ✨</button></div></div>
+    <div class="slide" id="slide-2"><div class="card"><h1>هيبة الملوك ⚪</h1><p>بشوف فيك نفس النقاء اللي في قميص مدريد.. حضورك بيخلق هيبة وسكينة، كأنك البرنابيو اللي بيحتضن مشاعري.</p><button onclick="nextSlide(3)">اللي بعده.. ✨</button></div></div>
+    <div class="slide" id="slide-3"><div class="card"><h1>سحر مدريد 💙</h1><p>حب مدريد بيجري في دمك، وحبك سكن في الروح.. أنت الشخص الوحيد اللي "أدائه" في حياتي ملهوش بديل.</p><button onclick="nextSlide(4)">كمل.. ✨</button></div></div>
+    
+    <div class="slide" id="slide-4">
+        <div class="card">
+            <h1>تاريخ الريمونتادا 🗓️</h1>
+            <p>1 / 10.. اليوم ده هو "الريمونتادا" اللي غيرت مجرى حياتي.</p>
+            <p>قبل التاريخ ده كنت في حال، وبعده بقيت أنت كل أمنياتي والهدف اللي قلبي بيسعى له دايماً.</p>
+            <button onclick="nextSlide(5)">اللي جاي أحلى.. ✨</button>
+        </div>
+    </div>
+
+    <div class="slide" id="slide-5"><div class="card"><h1>معنى الفوز 🏆</h1><p>مدريد بتكسب الـ 15، وأنا مكسبى هو وجودك.. أنت البطولة اللي بستناها كل يوم، والانتصار اللي بيحلّي دنيتي.</p><button onclick="nextSlide(6)">التالي.. ✨</button></div></div>
+    <div class="slide" id="slide-6"><div class="card"><h1>الوفاء الأبدي ⚪</h1><p>زي وفاء جمهور الملكي، هفضل وفية لإعجابي بيك.. هفضل أشجعك في صمت، وأتمنالك تكون دايماً في القمة.</p><button onclick="nextSlide(7)">قربنا.. ✨</button></div></div>
+    <div class="slide" id="slide-7"><div class="card"><h1>ضحكتك هي الكأس ❤️</h1><p>ضحكتك هي "الريمونتادا" اللي بترد فيا الروح.. كأنها هدف في الدقيقة 90 أنقذ قلبي ورسم الفرحة من جديد.</p><button onclick="nextSlide(8)">كمل.. ✨</button></div></div>
+    <div class="slide" id="slide-8"><div class="card"><h1>نجمي الأول ⭐</h1><p>في مجرة مدريد نجوم كتير، بس أنت النجم اللي مالي سمانا.. الشخص اللي مش شايفة غيره ولا بتمنى أغلى منه.</p><button onclick="nextSlide(9)">صفحة المشاعر.. ❤️</button></div></div>
+    <div class="slide" id="slide-9"><div class="card"><h1>وعد للآخر 💙</h1><p>مدريد مابتعرفش اليأس، وأنا عمري ما هيأس من حبي ليك.. هفضل دايماً هنا، معجبة بيك وداعمة ليك في كل خطوة.</p><button onclick="nextSlide(10)">مسك الختام.. 🎬</button></div></div>
+
+    <div class="slide" id="slide-10">
+        <div class="card">
+            <div class="heart-icon">👑</div>
+            <h1>Hala Madrid y Nada Más 🏆</h1>
+            <p>أنت الفوز الحقيقي اللي قلبي احتفل بيه..</p>
+            
+            <audio id="madridAudio" loop preload="auto">
+                <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Ketsa/Raising_Frequency/Ketsa_-_09_-_No_doubt.mp3" type="audio/mpeg">
+            </audio>
+            
+            <button onclick="playMusic()" style="background: #FEBE10; color: #001e4e;">اسمع نشيد الملوك 🎶</button>
+
+            <p style="color: #001e4e; font-weight: bold; margin-top: 25px; font-size: 20px; border-top: 2px dashed #FEBE10; padding-top: 15px;">
+                "أنت الريمونتادا اللي نورت عتمة قلبي..<br>مدريدي الهوى، وأنت مَلِكي للأبد."
+            </p>
+            <button onclick="location.reload()">إعادة الحكاية 🔄</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function checkPassword() {
+        const pass = document.getElementById('password').value;
+        if (pass === '110' || pass === '1/10') { nextSlide(1); } 
+        else { alert('التاريخ غلط! ركز يا مَلِكي 😉'); }
+    }
+    function nextSlide(n) {
+        const slides = document.querySelectorAll('.slide');
+        slides.forEach(s => s.classList.remove('active'));
+        document.getElementById('slide-' + n).classList.add('active');
+    }
+    function playMusic() {
+        const audio = document.getElementById('madridAudio');
+        audio.play().catch(e => alert("اضغط مرة تانية لتشغيل الصوت!"));
+    }
+</script>
+
+</body>
+  </html>
+  
